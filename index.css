@@ -133,9 +133,7 @@ h2{
 	.jobImage{
 		margin-left: auto;
 		margin-right: auto;}
-	.jobList{
-		margin-left: auto;
-		margin-right: auto;}
+	
 }
 
 @media screen and (max-width: 800px) {
