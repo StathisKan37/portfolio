@@ -1,5 +1,5 @@
 :root{
-	// Midnight magic
+	/* Midnight magic */
 	--Black: #02010a;
 	--Prussian_blue: #04052e;
 	--Deep_twilight: #140152;
@@ -106,16 +106,16 @@ h2{
 	margin: 50px;
 	padding: 50px;
 	display: flex;
-	justify-content: start;}
+	justify-content: start;
+	font-family: Arial, Helvetica, sans-serif;}
 .jobList{
 	margin: 10px 100px;
 	padding: 10px;
-	font-family: Arial, Helvetica, sans-serif;
 	font-size: 25px;
 	color: var(--Ice_blue);}
 .jobImage{
-	width: 400px;
-	height: 400px;
+	width: 500px;
+	height: 500px;
 	border-radius:15px;}
 
 @media screen and (max-width: 1300px) {
@@ -129,11 +129,8 @@ h2{
 		align-items: center;}
 
 	.jobContainer{
-		flex-direction: column;}
-	.jobImage{
-		margin-left: auto;
-		margin-right: auto;}
-	
+		flex-direction: column;
+		align-items: center;}
 }
 
 @media screen and (max-width: 800px) {
@@ -154,6 +151,7 @@ h2{
 	.personality{
 		margin: 20px 15px;
 		font-size: 20px;}
+	
 	.armyContainer{
 		margin: 15px;
 		padding: 15px;}
@@ -162,6 +160,7 @@ h2{
 	.armyImage{
 		width: 95%;
 		height: 95%;}
+	
 	.programmingContainer{
 		margin: 15px;
 		padding: 15px;}
@@ -173,10 +172,14 @@ h2{
 	.programmingList{
 		text-align: center;
 		font-size: 20px;}
+	
+	.jobContainer{
+		margin: 15px;
+		padding: 15px;}
 	.jobList{
-		font-size: 20px;
-	padding: 0px;}
+		margin: 0;
+		font-size: 20px;}
 	.jobImage{
-		width: 100%;
-		height: 100%;}
+		width: 90%;
+		height: 90%;}
 }
